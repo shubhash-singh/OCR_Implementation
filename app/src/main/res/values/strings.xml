@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">OCR Implementation</string>
+    <string name="ocr_text_recognition">OCR Text Recognition</string>
+    <string name="capture">Capture</string>
+    <string name="gallery">Gallery</string>
+    <string name="hide_camera">Hide Camera</string>
+    <string name="clear_text">Clear Text</string>
+    <string name="no_text_recognized_yet">No text recognized yet</string>
+    <string name="recognized_text">Recognized Text:</string>
+    <string name="no_text_yet">No text yet</string>
+</resources>
