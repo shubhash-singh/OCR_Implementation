@@ -17,6 +17,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
         android:background="#F5F5F5"
+        android:textColor="@color/black"
         android:padding="12dp"
         android:text="Capture an image to see OCR results"
         android:textSize="14sp" />

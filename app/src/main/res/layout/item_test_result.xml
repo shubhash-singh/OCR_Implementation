@@ -12,6 +12,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Image: 1.png"
+        android:textColor="@color/black"
         android:textStyle="bold"
         android:textSize="14sp"
         android:layout_marginBottom="4dp" />
@@ -21,6 +22,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Expected: 3 + 4 = 7"
+        android:textColor="@color/black"
         android:textSize="13sp"
         android:layout_marginBottom="2dp" />
 
@@ -29,6 +31,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Recognized: 3 + 4"
+        android:textColor="@color/black"
         android:textSize="13sp"
         android:layout_marginBottom="4dp" />
 
@@ -37,6 +40,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="✓ CORRECT"
+        android:textColor="@color/black"
         android:textStyle="bold"
         android:textSize="12sp" />
 
